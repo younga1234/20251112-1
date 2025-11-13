@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Project: exclude oversized/local data
+/data/보성주변유적/**
+/data/장흥주변유적/**
+/data/보성-장흥간 철도개설구간 내(1,3공구) 유적 문화재 정밀발굴조사 약식보고서.hwp
+
+# Node/npm (if any)
+node_modules/
+
